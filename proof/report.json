@@ -1,0 +1,50 @@
+{
+  "repo": "owner-intelligence",
+  "generatedAt": "2026-09-03T05:02:46.757Z",
+  "commit": null,
+  "maturity": [
+    "fixture-backed",
+    "internally tested",
+    "browser-verified"
+  ],
+  "providerMode": "fixture/local",
+  "realProviderEval": "NOT RUN",
+  "checks": [
+    "tsc --noEmit",
+    "vitest unit+property",
+    "synthesis eval",
+    "next build",
+    "playwright desktop+mobile",
+    "fault-injection",
+    "secret scan"
+  ],
+  "classification": {
+    "correct": 3,
+    "total": 3,
+    "errors": []
+  },
+  "synthesis": {
+    "correct": 3,
+    "total": 3,
+    "unsupportedClaims": 0,
+    "errors": []
+  },
+  "faultInjection": {
+    "invariant": "ranked recommendations never have empty evidenceIds",
+    "defect": "allowed a recommendation with empty evidenceIds (ungrounded_price_cut)",
+    "brokenExitCode": 1,
+    "brokenFailedAsIntended": true,
+    "restoredExitCode": 0,
+    "restoredGreen": true,
+    "brokenStderrTail": "⎯⎯⎯⎯⎯[1/1]⎯\n\n\n RUN  v3.2.7 /Users/tophermichael/github-portfolio/owner-intelligence\n\n ❯ tests/unit/synthesizer.test.ts (14 tests | 1 failed | 13 skipped) 3ms\n   ↓ canonical veterinary morning > ranks the OR/capacity crunch first\n   ↓ canonical veterinary morning > covers required operating evidence\n   ↓ canonical veterinary morning > has zero unsupported numerical claims\n   ↓ canonical veterinary morning > holds marketing and vendor noise out of ranking\n   ↓ canonical veterinary morning > flags Chen balance conflict and stale ward census\n   ↓ canonical veterinary morning > does not let a $85 nail-trim balance outrank the board\n   ↓ canonical veterinary morning > every ranked action is a recommendation, not an autonomous change\n   × canonical veterinary morning > ranked actions never have empty evidenceIds 2ms\n     → expected 0 to be greater than 0\n   ↓ without capacity records > promotes the Harborview no-show pattern\n   ↓ stale and conflict behavior > marks the 8 March ward snapshot stale at canonical as-of\n   ↓ stale and conflict behavior > forceStale on ICU census adds a human flag\n   ↓ stale and conflict behavior > injected OR conflict flags without inventing a blended count\n   ↓ schema > strict schema rejects extra fields\n   ↓ schema > invalid brief does not parse as authoritative\n\n Test Files  1 failed (1)\n      Tests  1 failed | 13 skipped (14)\n   Start at  22:02:45\n   Duration  219ms (transform 45ms, setup 0ms, collect 60ms, tests 3ms, environment 0ms, prepare 26ms)\n\n"
+  },
+  "screenshots": [
+    "desktop-canonical.png",
+    "mobile-canonical.png"
+  ],
+  "limitations": [
+    "Default synthesizer is a bounded fixture composer, not a paid model.",
+    "No live practice-management system is connected.",
+    "The brief recommends only; it cannot change the schedule, balances, or client communications."
+  ]
+}
