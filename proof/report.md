@@ -1,7 +1,7 @@
 # Owner Intelligence proof
 
-- Generated: 2026-09-03T05:04:01.809Z
-- Commit: bb5d3c167a51675b023d9da61be0be7a9b933635
+- Generated: 2026-09-03T05:15:32.039Z
+- Commit: 1ddfee965b4c121959ae06c2d45637891aa9323b
 - Maturity: fixture-backed + internally tested + browser-verified
 - Provider mode: fixture/local
 - Real-provider eval: NOT RUN
